@@ -2,7 +2,7 @@ from flask import Flask, request
 
 app = Flask(__name__)
 
-VERIFY_TOKEN = "my_verify_token"
+VERIFY_TOKEN = "EAAPCXfG5R0QBSC5kbca7bwBJQZAd8ZBX6BG1RmgRD4EQdyDaEuCiQKTC865BMBxhaviWOVSBE6rldHhDrp4PifFxDInZBQIap6BVur3VA7lO21KbDCeWDZAsH7qUA4vQBmDZCW1Jjr0sEnpZAqo1EGLq6ugBuF4kHHveZBYMzFBm9iLMwRvcvoChBdTZAfZCVCuobO8VXh7W4ZBgZDZD"
 
 @app.route("/")
 def home():
